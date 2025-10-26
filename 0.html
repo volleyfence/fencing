@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <!--[if lt IE 9]>
+    <script src="http://html5shiv.googlecode.com/svn/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <title>作成中|騎士道</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!--長押し禁止-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script>
+     $(function(){
+       var timer;
+       $("img").on("touchstart",function(){
+	 timer = setTimeout(function(){
+	   alert("画像は保存できません")
+	 },500)
+	 return false;
+       })
+       $("img").on("touchend",function(){
+	 clearTimeout(timer);
+	 return false;
+       })			
+     })
+    </script>
+    
+  </head>
+  
+  <body>
+    
+    <h1></h1>
+    <br>
+    
+    <div class="main1">
+      
+      <p>作成中です。しばらくお待ちください。</p>
+      <img src="image/1375921477242.jpg" width="200" height="200" alt="ごめんなさい" title="ごめんなさい" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;">
+      
+      <hr>
+      <p>
+		<a href=".html"><abbr title="">前の記事へ</abbr></a>
+		<a href="index.html">ホームに戻る</a>
+		<a href=".html"><abbr title="">次の記事へ</abbr></a></p>
+      <br>
+      <script>
+       document.write("最終更新日：" + document.lastModified);
+      </script>
+    </div>
+    
+    <nav class="navi">
+      
+      <h4><a href="http://www.cse.ce.nihon-u.ac.jp/webcon/"><img src="image/webcon.png" alt="Webコンテンツ及び演習TOP" title="Webコンテンツ及び演習TOP" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="webcon"></a></h4>
+      <hr>
+      
+      <h3><img src="image/mokuji.png" alt="騎士道 もくじ" title="騎士道 もくじ" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="max"></h3>
+      <ul style="list-style-type: none; margin-left: -40px; margin-top: -20px;">
+	<li><a href="index.html"><img src="image/TOP.png" alt="TOP" title="TOP" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="menu"></a></li>
+	<li><a href="about_fencing.html"><img src="image/about_fencing.png" alt="フェンシングとは" title="フェンシングとは" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="menu"></a></li>
+	<li><a href="rule.html"><img src="image/rule.png" alt="種目とルール" title="種目とルール" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="menu"></a></li>
+	<li><a href="inter_high.html"><img src="image/inter_high.png" alt="インターハイ" title="インターハイ" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="menu"></a></li>
+	<li><a href="0.html"><img src="image/last.png" alt="おわりに" title="おわりに" onContextmenu="alert('画像のコピーは禁止します'); return false;" onMouseDown="return false;" class="menu"></a></li>
+      </ul>
+      
+    </nav>
+    
+    <div class="sp_top_menu">
+      <div class="sp_menu">
+	<label for="Panel1">★騎士道 もくじ★</label>
+	<input type="checkbox" id="Panel1" class="on-off">
+	<ul>
+	  <li><a href="about_fencing.html">フェンシングとは</a></li>
+	  <li><a href="rule.html">種目とルール</a></li>
+	  <li><a href="inter_high.html">インターハイ</a></li>
+	  <li><a href="0.html">おわりに</a></li>
+	</ul>
+      </div>
+    </div>
+    
+  </body>
+</html>
